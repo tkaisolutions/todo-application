@@ -4,6 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>To Do App Digiskills</title>
+  <!-- style.css  -->
+  <link rel="stylesheet" href="css/style.css">
   
 </head>
 <body>
@@ -15,32 +17,32 @@
 
   <main>
     <!-- Add task form -->
-    <section>
+    <section class="form-box">
       <h2>Add a Task</h2>
       <form>
-        <div>
+        <div class="form-group">
           <label for="title">Task Title</label>
-          <input type="text" placeholder="Enter your task">
+          <input type="text" id="title" placeholder="Enter your task">
         </div>
-        <div>
+        <div class="form-group">
           <label for="date">Due Date</label>
-          <input type="date">
+          <input type="date" id="date">
         </div>
-        <div>
+        <div class="form-group">
           <label for="priority">Priority</label>
-          <select>
+          <select id="priority">
             <option>Low</option>
             <option>Medium</option>
             <option>High</option>
           </select>
         </div>
-        <button type="button">Add Task</button>
+        <button type="button" class="add-btn">Add Task</button>
       </form>
     </section>
 
     <!-- Filter buttons -->
-    <section>
-      <button type="button">All</button>
+    <section class="filters">
+      <button type="button" class="active">All</button>
       <button type="button">Active</button>
       <button type="button">Completed</button>
     </section>
@@ -49,78 +51,78 @@
     <section>
       <h2>My Tasks</h2>
       <ul>
-        <li>
-          <input type="checkbox">
-          <div>
-            <label for="task1">Reply to client emails</label>
+        <li class="task">
+          <input type="checkbox" id="task1">
+          <div class="task-info">
+            <label class="task-title" for="task1">Reply to client emails</label>
             <p>
-              <span>High</span>
+              <span class="priority high">High</span>
               Due: <time datetime="2026-12-28">28 Dec 2026</time>
             </p>
           </div>
-          <div>
+          <div class="task-buttons">
             <button type="button">Edit</button>
-            <button type="button">Delete</button>
+            <button type="button" class="delete-btn">Delete</button>
           </div>
         </li>
 
-        <li>
-          <input type="checkbox">
-          <div>
-            <label for="task2">Prepare weekly report</label>
+        <li class="task">
+          <input type="checkbox" id="task2">
+          <div class="task-info">
+            <label class="task-title" for="task2">Prepare weekly report</label>
             <p>
-              <span>Medium</span>
+              <span class="priority medium">Medium</span>
               Due: <time datetime="2026-12-29">29 Dec 2026</time>
             </p>
           </div>
-          <div>
+          <div class="task-buttons">
             <button type="button">Edit</button>
-            <button type="button">Delete</button>
+            <button type="button" class="delete-btn">Delete</button>
           </div>
         </li>
 
-        <li>
-          <input type="checkbox">
-          <div>
-            <label for="task3">Buy groceries</label>
+        <li class="task">
+          <input type="checkbox" id="task3">
+          <div class="task-info">
+            <label class="task-title" for="task3">Buy groceries</label>
             <p>
-              <span>Low</span>
+              <span class="priority low">Low</span>
               Due: <time datetime="2026-12-30">30 Dec 2026</time>
             </p>
           </div>
-          <div>
+          <div class="task-buttons">
             <button type="button">Edit</button>
-            <button type="button">Delete</button>
+            <button type="button" class="delete-btn">Delete</button>
           </div>
         </li>
 
-        <li>
-          <input type="checkbox" checked>
-          <div>
-            <label for="task4">Pay electricity bill</label>
+        <li class="task completed">
+          <input type="checkbox" id="task4" checked>
+          <div class="task-info">
+            <label class="task-title" for="task4">Pay electricity bill</label>
             <p>
-              <span>High</span>
+              <span class="priority high">High</span>
               Due: <time datetime="2026-12-26">26 Dec 2026</time>
             </p>
           </div>
-          <div>
+          <div class="task-buttons">
             <button type="button">Edit</button>
-            <button type="button">Delete</button>
+            <button type="button" class="delete-btn">Delete</button>
           </div>
         </li>
 
-        <li>
-          <input type="checkbox" checked>
-          <div>
-            <label for="task5">Clean the desk</label>
+        <li class="task completed">
+          <input type="checkbox" id="task5" checked>
+          <div class="task-info">
+            <label class="task-title" for="task5">Clean the desk</label>
             <p>
-              <span>Low</span>
+              <span class="priority low">Low</span>
               Due: <time datetime="2026-12-24">24 Dec 2026</time>
             </p>
           </div>
-          <div>
+          <div class="task-buttons">
             <button type="button">Edit</button>
-            <button type="button">Delete</button>
+            <button type="button" class="delete-btn">Delete</button>
           </div>
         </li>
       </ul>
@@ -128,7 +130,7 @@
   </main>
 
   <footer>
-    <p>&copy; 2026 My Daily Tasks. All rights reserved.</p>
+    <p>&copy; 2026 To Do Application. Digiskills. All rights reserved.</p>
   </footer>
 
 </body>
